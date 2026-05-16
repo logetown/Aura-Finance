@@ -1,0 +1,43 @@
+﻿node : file:///D:/WAD_Reac
+tapplication/fetch2.mjs:1
+At line:1 char:1
++ node fetch2.mjs *>&1 | 
+Out-File -FilePath 
+out.txt -Encoding utf8; 
+Get ...
++ ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo        
+      : NotSpecified: (f  
+  ile:///D:/WAD_...on/f   
+ etch2.mjs:1:String) [    
+], RemoteException
+    + FullyQualifiedError 
+   Id : NativeCommandErr  
+  or
+ 
+import { StitchClient } 
+from '@google/stitch-sdk';
+         ^^^^^^^^^^^^
+SyntaxError: The 
+requested module 
+'@google/stitch-sdk' does 
+not provide an export 
+named 'StitchClient'
+    at 
+ModuleJob._instantiate (no
+de:internal/modules/esm/mo
+dule_job:228:21)
+    at async 
+ModuleJob.run (node:intern
+al/modules/esm/module_job:
+335:5)
+    at async onImport.trac
+ePromise.__proto__ (node:i
+nternal/modules/esm/loader
+:647:26)
+    at async asyncRunEntry
+PointWithESMLoader (node:i
+nternal/modules/run_main:1
+17:5)
+
+Node.js v22.18.0
